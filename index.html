@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Barbearia Navalha de Ouro - cortes clássicos, barba e atendimento de qualidade.">
+  <title>Barbearia Navalha de Ouro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <a href="#inicio" class="logo">✂ Navalha de Ouro</a>
+    <nav>
+      <ul class="menu">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#agendamento">Agendar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <span class="selo">Desde 1995</span>
+      <h1>Tradição e estilo em cada corte</h1>
+      <p>Cuidando do visual do homem clássico com navalha, café e boa conversa.</p>
+      <a href="#agendamento" class="botao">Agende seu horário</a>
+    </section>
+
+    <section id="servicos" class="secao">
+      <h2>Nossos Serviços</h2>
+      <div class="cards">
+        <article class="card">
+          <span class="icone">✂</span>
+          <h3>Corte Clássico</h3>
+          <p>Tesoura e máquina com acabamento na navalha.</p>
+          <strong>R$ 40,00</strong>
+        </article>
+        <article class="card">
+          <span class="icone">🪒</span>
+          <h3>Barba Completa</h3>
+          <p>Toalha quente, óleo e finalização com navalha.</p>
+          <strong>R$ 30,00</strong>
+        </article>
+        <article class="card">
+          <span class="icone">★</span>
+          <h3>Corte + Barba</h3>
+          <p>O pacote completo para sair renovado.</p>
+          <strong>R$ 60,00</strong>
+        </article>
+      </div>
+    </section>
+
+    <section id="sobre" class="secao escura">
+      <h2>Sobre Nós</h2>
+      <p>Somos uma barbearia de bairro que une o jeito antigo de atender com técnicas atuais. Ambiente tranquilo, café fresquinho e profissionais com mais de 20 anos de experiência.</p>
+      <ul class="destaques">
+        <li><strong>+25</strong> anos de tradição</li>
+        <li><strong>6 dias</strong> por semana</li>
+        <li><strong>100%</strong> navalha afiada</li>
+      </ul>
+      <p>Seg a Sáb: 9h às 19h &nbsp;|&nbsp; Rua das Palmeiras, 123 - Centro</p>
+    </section>
+
+    <section id="agendamento" class="secao">
+      <h2>Agende seu horário</h2>
+      <form id="form-agenda" novalidate>
+        <label for="nome">Seu nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Ex.: João Silva">
+
+        <label for="servico">Serviço</label>
+        <select id="servico" name="servico">
+          <option value="" data-preco="">Escolha um serviço</option>
+          <option value="corte" data-preco="40">Corte Clássico</option>
+          <option value="barba" data-preco="30">Barba Completa</option>
+          <option value="combo" data-preco="60">Corte + Barba</option>
+        </select>
+        <p id="preco" class="preco"></p>
+
+        <label for="data">Data</label>
+        <input type="date" id="data" name="data">
+
+        <button type="submit" class="botao">Confirmar agendamento</button>
+        <p id="mensagem" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>&copy; 2026 Barbearia Navalha de Ouro. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
