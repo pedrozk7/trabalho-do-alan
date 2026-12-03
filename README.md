@@ -49,23 +49,6 @@ barbearia/
 3. Abra o arquivo `index.html` no seu navegador.
 
 ---
-
-## 🚀 Publicar no GitHub Pages
-
-1. Crie um repositório **público** no GitHub.
-2. Envie os arquivos do projeto:
-   ```bash
-   git init
-   git add .
-   git commit -m "feat: adiciona site da Barbearia Navalha de Ouro"
-   git branch -M main
-   git remote add origin [https://github.com/Pedrozk7/Trabalho-do-Alan.git](https://github.com/Pedrozk7/Trabalho-do-Alan.git)
-   git push -u origin main
-   ```
-3. Vá em **Settings → Pages**.
-4. Em **Source**, selecione **Deploy from a branch**, escolha a branch `main` e a pasta `/ (root)`.
-5. Salve e aguarde alguns instantes para o link ficar ativo.
-
 ---
 
 ## 🔮 Próximos passos
