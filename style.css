@@ -1,4 +1,4 @@
-/* ===== Paleta de cores (variáveis) ===== */
+
 :root {
   --preto: #1a1512;
   --marrom: #2b211b;
@@ -7,10 +7,10 @@
   --creme: #f5efe6;
   --erro: #b3261e;
   --ok: #2e7d32;
-  --suave: cubic-bezier(.22, .61, .36, 1); /* curva de animação suave */
+  --suave: cubic-bezier(.22, .61, .36, 1); 
 }
 
-/* ===== Base ===== */
+
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 80px; }
 body {
@@ -23,11 +23,11 @@ h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.2; 
 a { text-decoration: none; }
 ::selection { background: var(--dourado); color: var(--preto); }
 
-/* ===== Animações ===== */
+
 @keyframes subir { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
 @keyframes risco { from { width: 0; } to { width: 60px; } }
 
-/* ===== Cabeçalho (Flexbox) ===== */
+
 .topo {
   display: flex;
   justify-content: space-between;
@@ -54,7 +54,7 @@ a { text-decoration: none; }
 .menu a:hover { color: var(--dourado-claro); }
 .menu a:hover::after { width: 100%; }
 
-/* ===== Hero ===== */
+
 .hero {
   display: flex;
   flex-direction: column;
@@ -86,7 +86,7 @@ a { text-decoration: none; }
 .hero h1 { font-size: clamp(2.2rem, 6vw, 3.8rem); color: var(--dourado); margin-bottom: 16px; max-width: 800px; }
 .hero p { font-size: clamp(1rem, 2.5vw, 1.25rem); margin-bottom: 34px; max-width: 560px; }
 
-/* ===== Botão ===== */
+
 .botao {
   position: relative;
   overflow: hidden;
@@ -103,7 +103,7 @@ a { text-decoration: none; }
   box-shadow: 0 4px 14px rgba(201, 162, 77, .35);
   transition: transform .3s var(--suave), box-shadow .3s var(--suave);
 }
-.botao::after { /* brilho que passa pelo botão */
+.botao::after { 
   content: '';
   position: absolute;
   top: 0; left: -80%;
@@ -115,7 +115,7 @@ a { text-decoration: none; }
 .botao:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(201, 162, 77, .5); }
 .botao:hover::after { left: 130%; }
 
-/* ===== Seções ===== */
+
 .secao { padding: 90px 8%; text-align: center; }
 .secao h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); margin-bottom: 40px; }
 .secao h2::after { content: ''; display: block; width: 60px; height: 3px; background: var(--dourado); margin: 14px auto 0; border-radius: 2px; }
@@ -123,7 +123,7 @@ a { text-decoration: none; }
 .escura h2 { color: var(--dourado-claro); }
 .escura p { max-width: 700px; margin: 0 auto 12px; }
 
-/* ===== Destaques (Grid) ===== */
+
 .destaques {
   list-style: none;
   display: grid;
@@ -136,7 +136,7 @@ a { text-decoration: none; }
 .destaques li:hover { background: rgba(201, 162, 77, .12); }
 .destaques strong { display: block; font-family: 'Playfair Display', serif; font-size: 1.9rem; color: var(--dourado); }
 
-/* ===== Cards (Grid) ===== */
+
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px; max-width: 1000px; margin: 0 auto; }
 .card {
   background: #fff;
@@ -162,7 +162,7 @@ a { text-decoration: none; }
 .card h3 { margin-bottom: 10px; }
 .card strong { display: block; margin-top: 14px; color: var(--dourado); font-size: 1.4rem; }
 
-/* ===== Formulário ===== */
+
 form {
   display: flex;
   flex-direction: column;
@@ -193,10 +193,10 @@ input:focus, select:focus { outline: none; border-color: var(--dourado); box-sha
 .erro { color: var(--erro); }
 .ok { color: var(--ok); }
 
-/* ===== Rodapé ===== */
+
 .rodape { background: var(--preto); color: var(--creme); text-align: center; padding: 24px; font-size: .9rem; border-top: 3px solid var(--dourado); }
 
-/* ===== Aparecer ao rolar a página (navegadores compatíveis) ===== */
+
 @supports (animation-timeline: view()) {
   .card, .destaques li, form {
     animation: subir linear both;
@@ -206,7 +206,7 @@ input:focus, select:focus { outline: none; border-color: var(--dourado); box-sha
   .secao h2::after { animation: risco linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
 }
 
-/* ===== Responsividade (celular) ===== */
+
 @media (max-width: 600px) {
   .topo { flex-direction: column; gap: 10px; }
   .menu { gap: 18px; }
@@ -215,7 +215,7 @@ input:focus, select:focus { outline: none; border-color: var(--dourado); box-sha
   form { padding: 28px 20px; }
 }
 
-/* ===== Respeita quem prefere menos movimento ===== */
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
